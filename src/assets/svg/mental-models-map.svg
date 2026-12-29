@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="mm-title mm-desc" class="mc-diagram">
+  <title id="mm-title">思维模型知识地图</title>
+  <desc id="mm-desc">以思维模型库为中心，分为看清现实、看见约束、看见时间、看见系统、看见自己五个集群，并列出代表性模型。</desc>
+  <defs>
+    <style>
+      .mm-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .mm-h{font-size:28px;font-weight:700;fill:#202923}
+      .mm-sub{font-size:14.5px;fill:#69736D}
+      .mm-card{fill:#FFFFFF;stroke:#E1E4DE}
+      .mm-ct{font-size:16.5px;font-weight:700}
+      .mm-chip{font-size:13px;fill:#4F5B55}
+      .mm-note{font-size:12.5px;fill:#69736D}
+    </style>
+    <filter id="mm-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#202923" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <rect width="960" height="640" rx="18" fill="#FAF8F3"/>
+  <text x="48" y="56" class="mm-t mm-h">思维模型知识地图</text>
+  <text x="48" y="84" class="mm-t mm-sub">围绕五类核心问题，把模型放进“用途”里记忆，而不是背名词</text>
+
+  <g fill="none" stroke-width="2" opacity="0.75">
+    <path d="M 392 182 C 330 172 300 150 250 140" stroke="#29483D"/>
+    <path d="M 568 182 C 630 172 660 150 710 140" stroke="#8A5A2B"/>
+    <path d="M 590 330 C 640 350 680 388 720 420" stroke="#2F5D62"/>
+    <path d="M 370 330 C 320 350 280 388 240 420" stroke="#D58A52"/>
+    <path d="M 480 386 L 480 484" stroke="#526B3F"/>
+  </g>
+
+  <circle cx="480" cy="266" r="78" fill="#29483D"/>
+  <circle cx="480" cy="266" r="68" fill="none" stroke="#C6A66A" stroke-width="1.2" stroke-dasharray="4 5"/>
+  <text x="480" y="258" text-anchor="middle" class="mm-t" font-size="19" font-weight="700" fill="#F7F7F3">思维模型库</text>
+  <text x="480" y="284" text-anchor="middle" class="mm-t" font-size="12.5" fill="#D6E2DB">多模型 · 看边界</text>
+  <text x="480" y="303" text-anchor="middle" class="mm-t" font-size="11.5" fill="#C6A66A">不是现实本身</text>
+
+  <g filter="url(#mm-shadow)">
+    <rect x="36" y="94" width="250" height="118" rx="14" class="mm-card"/>
+    <rect x="674" y="94" width="250" height="118" rx="14" class="mm-card"/>
+    <rect x="674" y="398" width="250" height="118" rx="14" class="mm-card"/>
+    <rect x="36" y="398" width="250" height="118" rx="14" class="mm-card"/>
+    <rect x="345" y="486" width="270" height="100" rx="14" class="mm-card"/>
+  </g>
+
+  <g class="mm-t">
+    <rect x="36" y="94" width="250" height="5" rx="2.5" fill="#29483D"/>
+    <text x="56" y="128" class="mm-ct" fill="#29483D">看清现实</text>
+    <text x="56" y="153" class="mm-chip">第一性原理 · 地图与疆域</text>
+    <text x="56" y="174" class="mm-chip">概率思维 · 奥卡姆剃刀</text>
+    <text x="56" y="195" class="mm-chip">基准率 · 能力圈</text>
+
+    <rect x="674" y="94" width="250" height="5" rx="2.5" fill="#8A5A2B"/>
+    <text x="694" y="128" class="mm-ct" fill="#8A5A2B">看见约束</text>
+    <text x="694" y="153" class="mm-chip">机会成本 · 边际思维</text>
+    <text x="694" y="174" class="mm-chip">瓶颈与约束 · 安全边际</text>
+    <text x="694" y="195" class="mm-chip">比较优势 · 冗余设计</text>
+
+    <rect x="674" y="398" width="250" height="5" rx="2.5" fill="#2F5D62"/>
+    <text x="694" y="432" class="mm-ct" fill="#2F5D62">看见系统</text>
+    <text x="694" y="457" class="mm-chip">反馈回路 · 延迟 · 涌现</text>
+    <text x="694" y="478" class="mm-chip">存量与流量 · 杠杆点</text>
+    <text x="694" y="499" class="mm-chip">路径依赖 · 系统陷阱</text>
+
+    <rect x="36" y="398" width="250" height="5" rx="2.5" fill="#D58A52"/>
+    <text x="56" y="432" class="mm-ct" fill="#B46934">看见时间</text>
+    <text x="56" y="457" class="mm-chip">二阶思维 · 复利 · 延迟</text>
+    <text x="56" y="478" class="mm-chip">逆向思维 · 事前验尸</text>
+    <text x="56" y="499" class="mm-chip">路径依赖 · 长期主义</text>
+
+    <rect x="345" y="486" width="270" height="5" rx="2.5" fill="#526B3F"/>
+    <text x="365" y="520" class="mm-ct" fill="#526B3F">看见自己</text>
+    <text x="365" y="544" class="mm-chip">确认偏误 · 过度自信 · 元认知</text>
+    <text x="365" y="565" class="mm-chip">损失厌恶 · 动机性推理</text>
+  </g>
+  <text x="48" y="620" class="mm-t mm-note">读图：同一个问题往往需要 2–3 个模型交叉检查。模型之间可能冲突，冲突处正是需要证据与判断的地方。</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="so-title so-desc" class="mc-diagram">
+  <title id="so-title">二阶思维因果链</title>
+  <desc id="so-desc">对比两条行动路径：加班赶工在一阶带来短期产出，却在二阶造成疲劳与错误，三阶导致返工与更慢交付；投资流程改进则先付出学习成本，随后带来更稳定的长期产出。</desc>
+  <defs>
+    <marker id="so-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#29483D"/></marker>
+    <marker id="so-arrow-o" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#D58A52"/></marker>
+    <style>
+      .so-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .so-h{font-size:28px;font-weight:700;fill:#202923}
+      .so-sub{font-size:14.5px;fill:#69736D}
+      .so-lane{font-size:16.5px;font-weight:700;fill:#202923}
+      .so-stage{font-size:11.5px;font-weight:700;letter-spacing:1px}
+      .so-bt{font-size:16px;font-weight:700;fill:#202923}
+      .so-bd{font-size:12.5px;fill:#4F5B55}
+      .so-note{font-size:12.5px;fill:#69736D}
+    </style>
+  </defs>
+  <rect width="960" height="560" rx="18" fill="#FAF8F3"/>
+  <text x="48" y="56" class="so-t so-h">二阶思维：沿着“然后呢”继续往前走两步</text>
+  <text x="48" y="84" class="so-t so-sub">同一个决定，在三个时间尺度上可能产生完全不同的结果</text>
+
+  <g class="so-t">
+    <text x="48" y="126" class="so-stage" fill="#69736D" letter-spacing="1.5">时间尺度</text>
+    <text x="210" y="126" class="so-stage" fill="#B46934">一阶 · 立即</text>
+    <text x="430" y="126" class="so-stage" fill="#B46934">二阶 · 相关方反应</text>
+    <text x="680" y="126" class="so-stage" fill="#B46934">三阶 · 长期结构</text>
+  </g>
+
+  <text x="48" y="176" class="so-t so-lane">A. 直觉方案：靠加班赶进度</text>
+  <g>
+    <rect x="48" y="194" width="190" height="84" rx="12" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <text x="66" y="222" class="so-t so-bt">本周产出增加</text>
+    <text x="66" y="246" class="so-t so-bd">任务看起来被“推着走”</text>
+    <text x="66" y="264" class="so-t so-bd">问题暂时被压住</text>
+
+    <rect x="278" y="194" width="222" height="84" rx="12" fill="#FBF0E7" stroke="#D58A52"/>
+    <text x="296" y="222" class="so-t so-bt">疲劳累积、错误增多</text>
+    <text x="296" y="246" class="so-t so-bd">沟通变少，检查被跳过</text>
+    <text x="296" y="264" class="so-t so-bd">同事被迫跟着救火</text>
+
+    <rect x="540" y="194" width="200" height="84" rx="12" fill="#FBF0E7" stroke="#D58A52"/>
+    <text x="558" y="222" class="so-t so-bt">返工与人员流失</text>
+    <text x="558" y="246" class="so-t so-bd">交付反而更慢</text>
+    <text x="558" y="264" class="so-t so-bd">团队信任被透支</text>
+
+    <rect x="770" y="194" width="142" height="84" rx="12" fill="#29483D"/>
+    <text x="788" y="222" class="so-t" font-size="16" font-weight="700" fill="#F7F7F3">下一个周期</text>
+    <text x="788" y="246" class="so-t" font-size="12.5" fill="#D6E2DB">压力更大</text>
+    <text x="788" y="264" class="so-t" font-size="12.5" fill="#C6A66A">形成恶性循环</text>
+  </g>
+  <g fill="none" stroke="#D58A52" stroke-width="2.2" marker-end="url(#so-arrow-o)">
+    <path d="M 242 236 L 270 236"/><path d="M 504 236 L 532 236"/><path d="M 744 236 L 762 236"/>
+  </g>
+
+  <text x="48" y="338" class="so-t so-lane">B. 二阶方案：先投资流程与工具</text>
+  <g>
+    <rect x="48" y="356" width="190" height="84" rx="12" fill="#FBF0E7" stroke="#D58A52"/>
+    <text x="66" y="384" class="so-t so-bt">短期成本上升</text>
+    <text x="66" y="408" class="so-t so-bd">学习新流程、迁移数据</text>
+    <text x="66" y="426" class="so-t so-bd">几周内产出可能下降</text>
+
+    <rect x="278" y="356" width="222" height="84" rx="12" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <text x="296" y="384" class="so-t so-bt">团队适应与调整</text>
+    <text x="296" y="408" class="so-t so-bd">重复劳动减少</text>
+    <text x="296" y="426" class="so-t so-bd">错误更容易被提前发现</text>
+
+    <rect x="540" y="356" width="200" height="84" rx="12" fill="#E7EEE9" stroke="#29483D"/>
+    <text x="558" y="384" class="so-t so-bt">交付更稳定</text>
+    <text x="558" y="408" class="so-t so-bd">同样的人做出更多成果</text>
+    <text x="558" y="426" class="so-t so-bd">经验开始沉淀为流程</text>
+
+    <rect x="770" y="356" width="142" height="84" rx="12" fill="#29483D"/>
+    <text x="788" y="384" class="so-t" font-size="16" font-weight="700" fill="#F7F7F3">长期复利</text>
+    <text x="788" y="408" class="so-t" font-size="12.5" fill="#D6E2DB">能力与节奏</text>
+    <text x="788" y="426" class="so-t" font-size="12.5" fill="#C6A66A">形成正向循环</text>
+  </g>
+  <g fill="none" stroke="#29483D" stroke-width="2.2" marker-end="url(#so-arrow)">
+    <path d="M 242 398 L 270 398"/><path d="M 504 398 L 532 398"/><path d="M 744 398 L 762 398"/>
+  </g>
+
+  <rect x="48" y="474" width="864" height="54" rx="12" fill="#FFFFFF" stroke="#E6E8E2"/>
+  <text x="68" y="497" class="so-t" font-size="13.5" font-weight="700" fill="#29483D">三个追问，帮你从一阶走到二阶</text>
+  <text x="68" y="517" class="so-t" font-size="13" fill="#4F5B55">① 然后呢？谁会因此改变行为？　② 如果所有人都这样做，结果还成立吗？　③ 一年后，这个决定会带来什么新问题？</text>
+  <text x="48" y="550" class="so-t so-note">注意：二阶思维不是无限推演。想得太远会陷入决策瘫痪，关键是识别最可能发生、且影响最大的后续反应。</text>
+</svg>

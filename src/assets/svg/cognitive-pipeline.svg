@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="cp-title cp-desc" class="mc-diagram">
+  <title id="cp-title">人类认知信息处理流程图</title>
+  <desc id="cp-desc">信息从外界刺激进入感觉登记，经注意筛选进入工作记忆，与长期记忆互动后形成判断与决策；已有知识会自上而下影响注意与解释。</desc>
+  <defs>
+    <marker id="cp-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#29483D"/></marker>
+    <marker id="cp-arrow-o" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#D58A52"/></marker>
+    <marker id="cp-arrow-m" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#69736D"/></marker>
+    <style>
+      .cp-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .cp-h{font-size:28px;font-weight:700;fill:#202923}
+      .cp-sub{font-size:14.5px;fill:#69736D}
+      .cp-bt{font-size:17px;font-weight:700;fill:#202923}
+      .cp-bd{font-size:12px;fill:#69736D}
+      .cp-num{font-family:Georgia,serif;font-size:13px;fill:#C6A66A;font-weight:700}
+      .cp-card-t{font-size:16px;font-weight:700;fill:#29483D}
+      .cp-card-b{font-size:13px;fill:#4F5B55}
+      .cp-note{font-size:12.5px;fill:#69736D}
+    </style>
+  </defs>
+  <rect width="960" height="560" rx="18" fill="#FAF8F3"/>
+  <text x="48" y="58" class="cp-t cp-h">人类认知信息处理流程</text>
+  <text x="48" y="86" class="cp-t cp-sub">信息不是被动录像，而是一连串筛选、编码与重建</text>
+  <g class="cp-t" font-size="12" fill="#69736D">
+    <line x1="676" y1="56" x2="704" y2="56" stroke="#29483D" stroke-width="2" marker-end="url(#cp-arrow)"/>
+    <text x="712" y="60">信息流</text>
+    <line x1="782" y1="56" x2="810" y2="56" stroke="#D58A52" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#cp-arrow-o)"/>
+    <text x="818" y="60">自上而下影响</text>
+  </g>
+
+  <g class="cp-t">
+    <rect x="51" y="142" width="128" height="94" rx="12" fill="#FFFFFF" stroke="#D8DCD5"/>
+    <text x="65" y="166" class="cp-num">01</text><text x="115" y="191" text-anchor="middle" class="cp-bt">外界刺激</text><text x="115" y="216" text-anchor="middle" class="cp-bd">外界的人、事、信息</text>
+
+    <rect x="197" y="142" width="128" height="94" rx="12" fill="#FFFFFF" stroke="#D8DCD5"/>
+    <text x="211" y="166" class="cp-num">02</text><text x="261" y="191" text-anchor="middle" class="cp-bt">感觉登记</text><text x="261" y="216" text-anchor="middle" class="cp-bd">瞬间的原始输入</text>
+
+    <rect x="343" y="142" width="128" height="94" rx="12" fill="#F3EAD6" stroke="#C6A66A"/>
+    <text x="357" y="166" class="cp-num">03</text><text x="407" y="191" text-anchor="middle" class="cp-bt">注意筛选</text><text x="407" y="216" text-anchor="middle" class="cp-bd">决定什么被加工</text>
+
+    <rect x="489" y="142" width="128" height="94" rx="12" fill="#E7EEE9" stroke="#29483D"/>
+    <text x="503" y="166" class="cp-num">04</text><text x="553" y="191" text-anchor="middle" class="cp-bt">工作记忆</text><text x="553" y="216" text-anchor="middle" class="cp-bd">临时加工与组合</text>
+
+    <rect x="635" y="142" width="128" height="94" rx="12" fill="#FFFFFF" stroke="#D8DCD5"/>
+    <text x="649" y="166" class="cp-num">05</text><text x="699" y="191" text-anchor="middle" class="cp-bt">长期记忆</text><text x="699" y="216" text-anchor="middle" class="cp-bd">知识、经验、图式</text>
+
+    <rect x="781" y="142" width="128" height="94" rx="12" fill="#FFFFFF" stroke="#D8DCD5"/>
+    <text x="795" y="166" class="cp-num">06</text><text x="845" y="191" text-anchor="middle" class="cp-bt">判断与决策</text><text x="845" y="216" text-anchor="middle" class="cp-bd">解释、预测、行动</text>
+  </g>
+
+  <g stroke="#29483D" stroke-width="2.2" marker-end="url(#cp-arrow)">
+    <line x1="181" y1="189" x2="193" y2="189"/>
+    <line x1="327" y1="189" x2="339" y2="189"/>
+    <line x1="473" y1="189" x2="485" y2="189"/>
+    <line x1="619" y1="189" x2="631" y2="189"/>
+    <line x1="765" y1="189" x2="777" y2="189"/>
+  </g>
+
+  <path d="M 699 240 C 699 316 560 330 557 247" fill="none" stroke="#D58A52" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#cp-arrow-o)"/>
+  <text x="738" y="291" class="cp-t cp-note" fill="#9A5B2C" text-anchor="middle">自上而下：已有知识影响你注意什么、如何解释</text>
+
+  <g class="cp-t">
+    <rect x="48" y="368" width="276" height="122" rx="14" fill="#FFFFFF" stroke="#E6E8E2"/>
+    <rect x="48" y="368" width="5" height="122" rx="2.5" fill="#29483D"/>
+    <text x="72" y="398" class="cp-card-t">注意是瓶颈</text>
+    <text x="72" y="426" class="cp-card-b">只有被注意的信息才进入后续加工，</text>
+    <text x="72" y="447" class="cp-card-b">大量未被注意的刺激在早期就被过滤。</text>
+    <text x="72" y="472" class="cp-card-b">注意力放在哪里，决定了你“看见”什么。</text>
+
+    <rect x="342" y="368" width="276" height="122" rx="14" fill="#FFFFFF" stroke="#E6E8E2"/>
+    <rect x="342" y="368" width="5" height="122" rx="2.5" fill="#D58A52"/>
+    <text x="366" y="398" class="cp-card-t">工作记忆容量有限</text>
+    <text x="366" y="426" class="cp-card-b">经典估计是 7±2 个组块；后续研究</text>
+    <text x="366" y="447" class="cp-card-b">（如 Cowan, 2001）认为约 4 个组块。</text>
+    <text x="366" y="472" class="cp-card-b">组块化能扩展容量，但载荷过高会挤占思考。</text>
+
+    <rect x="636" y="368" width="276" height="122" rx="14" fill="#FFFFFF" stroke="#E6E8E2"/>
+    <rect x="636" y="368" width="5" height="122" rx="2.5" fill="#C6A66A"/>
+    <text x="660" y="398" class="cp-card-t">记忆是重构，不是回放</text>
+    <text x="660" y="426" class="cp-card-b">每次提取都在重新组装记忆，它会被</text>
+    <text x="660" y="447" class="cp-card-b">后来的信息、情绪与图式改写。</text>
+    <text x="660" y="472" class="cp-card-b">“记得很清楚”并不等于“记得很准确”。</text>
+  </g>
+  <text x="48" y="530" class="cp-t cp-note">图例：实线 = 信息流；虚线 = 自上而下影响。双向箭头表示编码与提取。此图为认知过程的简化示意，并非大脑解剖结构。</text>
+</svg>

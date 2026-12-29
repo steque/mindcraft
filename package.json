@@ -1,0 +1,21 @@
+{
+  "name": "mindcraft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MindCraft — 认知升级、思维模型与底层逻辑知识平台",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/build-static.mjs",
+    "preview": "vite preview --port 4180 --strictPort",
+    "assets:images": "node scripts/fetch-images.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "check:content": "node scripts/check-content.mjs",
+    "test:site": "node scripts/test-site.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.50.0",
+    "sharp": "^0.33.5",
+    "vite": "^6.0.7"
+  }
+}

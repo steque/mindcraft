@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 860" width="600" height="860" role="img" aria-label="《Make It Stick: The Science of Successful Learning》原创文字封面">
+  <rect width="600" height="860" fill="#E7ECE2"/>
+  <rect x="22" y="22" width="556" height="816" fill="none" stroke="#D58A52" stroke-width="1" opacity="0.55"/>
+  <text x="50" y="62" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" letter-spacing="2.4" fill="#D58A52" font-weight="700">MINDCRAFT READING LIST · 12</text>
+  <text x="550" y="62" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" letter-spacing="1.2" fill="#26402F" opacity="0.72">学习科学</text>
+  <g clip-path="url(#clip-make-it-stick)">
+    
+        <circle cx="300" cy="292" r="150" fill="none" stroke="#D58A52" stroke-width="2" opacity="0.85"/>
+        <circle cx="300" cy="292" r="116" fill="none" stroke="#D58A52" stroke-width="2" opacity="0.65"/>
+        <circle cx="300" cy="292" r="82" fill="#D58A52" opacity="0.9"/>
+        <circle cx="300" cy="292" r="46" fill="#E7ECE2" opacity="0.92"/>
+        <line x1="60" y1="292" x2="540" y2="292" stroke="#26402F" stroke-width="1.2" opacity="0.35"/>
+        <line x1="300" y1="130" x2="300" y2="454" stroke="#26402F" stroke-width="1.2" opacity="0.35"/>
+    <text x="540" y="430" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="168" font-weight="700" fill="#26402F" opacity="0.09">12</text>
+  </g>
+  <defs><clipPath id="clip-make-it-stick"><rect x="34" y="92" width="532" height="356"/></clipPath></defs>
+  <text x="50" y="506" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="70" font-weight="700" fill="#26402F" letter-spacing="1">认知天性</text><line x1="50" y1="590" x2="118" y2="590" stroke="#D58A52" stroke-width="3"/><text x="50" y="620" font-family="Georgia,'Times New Roman',serif" font-size="21" font-style="italic" fill="#26402F" opacity="0.88">MAKE IT STICK: THE SCIENCE OF</text><text x="50" y="650" font-family="Georgia,'Times New Roman',serif" font-size="21" font-style="italic" fill="#26402F" opacity="0.88">SUCCESSFUL LEARNING</text>
+  <line x1="50" y1="782" x2="550" y2="782" stroke="#26402F" stroke-width="1" opacity="0.22"/>
+  <text x="50" y="806" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="15" fill="#26402F" opacity="0.86">Peter C. Brown / Henry L. R… · 2014</text>
+  <text x="550" y="806" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#26402F" opacity="0.5">原创文字封面 · 非出版社原封面</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="fp-title fp-desc" class="mc-diagram">
+  <title id="fp-title">第一性原理拆解图</title>
+  <desc id="fp-desc">从一个被默认的问题出发，把假设拆成客观事实、硬约束与可改变假设，再自下而上重建方案，并用最小成本实验验证。</desc>
+  <defs>
+    <marker id="fp-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#29483D"/></marker>
+    <marker id="fp-arrow-o" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#D58A52"/></marker>
+    <style>
+      .fp-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .fp-h{font-size:28px;font-weight:700;fill:#202923}
+      .fp-sub{font-size:14.5px;fill:#69736D}
+      .fp-label{font-size:12px;font-weight:700;letter-spacing:1px;fill:#69736D}
+      .fp-bt{font-size:17px;font-weight:700;fill:#202923}
+      .fp-bd{font-size:13px;fill:#4F5B55}
+      .fp-note{font-size:12.5px;fill:#69736D}
+    </style>
+  </defs>
+  <rect width="960" height="600" rx="18" fill="#FAF8F3"/>
+  <text x="48" y="56" class="fp-t fp-h">第一性原理拆解图</text>
+  <text x="48" y="84" class="fp-t fp-sub">把“大家都这么做”拆成事实、约束与假设，再自下而上重建</text>
+
+  <rect x="315" y="104" width="330" height="62" rx="14" fill="#29483D"/>
+  <text x="480" y="130" text-anchor="middle" class="fp-t" font-size="12" fill="#C6A66A" letter-spacing="1.5">起点 · 一个被默认的问题</text>
+  <text x="480" y="153" text-anchor="middle" class="fp-t" font-size="16.5" font-weight="700" fill="#F7F7F3">“这件事本来就要花这么多成本 / 时间”</text>
+
+  <g fill="none" stroke="#29483D" stroke-width="2" marker-end="url(#fp-arrow)">
+    <path d="M 410 166 C 360 188 250 190 210 224"/>
+    <path d="M 480 166 L 480 220"/>
+    <path d="M 550 166 C 600 188 710 190 750 224"/>
+  </g>
+
+  <g class="fp-t">
+    <rect x="52" y="228" width="268" height="142" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <rect x="52" y="228" width="268" height="6" rx="3" fill="#29483D"/>
+    <text x="74" y="260" class="fp-label">STEP 01 · 客观事实</text>
+    <text x="74" y="288" class="fp-bt">无法凭愿望改变的规律</text>
+    <text x="74" y="315" class="fp-bd">物理限制、经济规律、人的注意力</text>
+    <text x="74" y="336" class="fp-bd">与激励反应、时间的基本约束。</text>
+    <text x="74" y="357" class="fp-bd">要问：这是可验证的事实吗？</text>
+
+    <rect x="346" y="228" width="268" height="142" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <rect x="346" y="228" width="268" height="6" rx="3" fill="#C6A66A"/>
+    <text x="368" y="260" class="fp-label">STEP 02 · 硬约束</text>
+    <text x="368" y="288" class="fp-bt">当前必须满足的边界</text>
+    <text x="368" y="315" class="fp-bd">法律、预算、安全标准、截止日期、</text>
+    <text x="368" y="336" class="fp-bd">团队现有能力。先别急着挑战它们，</text>
+    <text x="368" y="357" class="fp-bd">要问：哪些约束其实可以谈判？</text>
+
+    <rect x="640" y="228" width="268" height="142" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <rect x="640" y="228" width="268" height="6" rx="3" fill="#D58A52"/>
+    <text x="662" y="260" class="fp-label">STEP 03 · 可改变的假设</text>
+    <text x="662" y="288" class="fp-bt">只是“一直如此”的惯例</text>
+    <text x="662" y="315" class="fp-bd">行业默认做法、别人的经验、</text>
+    <text x="662" y="336" class="fp-bd">“不可能”的断言。它们最值得</text>
+    <text x="662" y="357" class="fp-bd">被单独拿出，用实验来检验。</text>
+  </g>
+
+  <g fill="none" stroke="#D58A52" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#fp-arrow-o)">
+    <path d="M 190 370 C 230 402 300 408 358 434"/>
+    <path d="M 480 370 L 480 428"/>
+    <path d="M 770 370 C 730 402 660 408 602 434"/>
+  </g>
+
+  <rect x="118" y="440" width="724" height="92" rx="16" fill="#E7EEE9" stroke="#29483D" stroke-width="1.5"/>
+  <text x="480" y="470" text-anchor="middle" class="fp-t" font-size="12" font-weight="700" fill="#29483D" letter-spacing="1.5">STEP 04 · 自下而上重建</text>
+  <text x="480" y="499" text-anchor="middle" class="fp-t" font-size="18" font-weight="700" fill="#202923">基本要素 + 新的组合方式 → 最小可行方案 → 低成本实验 → 反馈修正</text>
+  <text x="480" y="520" text-anchor="middle" class="fp-t" font-size="13" fill="#4F5B55">例如：不问“行业标准报价是多少”，而问“完成这件事最少需要哪些不可替代的环节”。</text>
+
+  <g class="fp-t" font-size="12.5" fill="#69736D">
+    <line x1="52" y1="566" x2="82" y2="566" stroke="#29483D" stroke-width="2" marker-end="url(#fp-arrow)"/>
+    <text x="90" y="570">自上而下拆解</text>
+    <line x1="226" y1="566" x2="256" y2="566" stroke="#D58A52" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#fp-arrow-o)"/>
+    <text x="264" y="570">用实验验证与回流</text>
+    <text x="480" y="570">提醒：第一性原理不是凡事推倒重来；成熟方案常常是更高效的默认起点。</text>
+  </g>
+</svg>

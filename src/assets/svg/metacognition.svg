@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="mc-title mc-desc" class="mc-diagram">
+  <title id="mc-title">元认知流程图</title>
+  <desc id="mc-desc">元认知包括任务前的计划、任务中的监控和任务后的反思；反思会调整下一次的计划与策略，形成持续改进的循环。</desc>
+  <defs>
+    <marker id="mc-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#29483D"/></marker>
+    <marker id="mc-arrow-o" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#D58A52"/></marker>
+    <style>
+      .mc-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .mc-h{font-size:28px;font-weight:700;fill:#202923}
+      .mc-sub{font-size:14.5px;fill:#69736D}
+      .mc-label{font-size:11.5px;font-weight:700;letter-spacing:1.3px}
+      .mc-bt{font-size:19px;font-weight:700;fill:#202923}
+      .mc-bd{font-size:13px;fill:#4F5B55}
+      .mc-note{font-size:12.5px;fill:#69736D}
+    </style>
+  </defs>
+  <rect width="960" height="560" rx="18" fill="#FAF8F3"/>
+  <text x="48" y="56" class="mc-t mc-h">元认知：对“思考”进行观察、监控与调节</text>
+  <text x="48" y="84" class="mc-t mc-sub">不是更用力地想，而是知道自己在用什么方法、进展如何、下一步该怎样调整</text>
+
+  <path d="M 752 104 C 670 52 360 52 300 104" fill="none" stroke="#D58A52" stroke-width="2.3" stroke-dasharray="7 5" marker-end="url(#mc-arrow-o)"/>
+  <rect x="336" y="46" width="276" height="30" rx="15" fill="#FBF0E7"/>
+  <text x="474" y="66" text-anchor="middle" class="mc-t" font-size="12.5" fill="#B46934">把反思变成下一次的计划与策略</text>
+
+  <rect x="48" y="112" width="268" height="152" rx="16" fill="#FFFFFF" stroke="#E1E4DE"/>
+  <rect x="48" y="112" width="268" height="6" rx="3" fill="#29483D"/>
+  <text x="70" y="146" class="mc-t mc-label" fill="#29483D">BEFORE · 任务前</text>
+  <text x="70" y="178" class="mc-t mc-bt">计划与选择策略</text>
+  <text x="70" y="206" class="mc-t mc-bd">· 目标是什么？怎样算完成？</text>
+  <text x="70" y="228" class="mc-t mc-bd">· 哪种方法可能有效？为什么？</text>
+  <text x="70" y="250" class="mc-t mc-bd">· 大概要多久？难点会在哪里？</text>
+
+  <rect x="644" y="112" width="268" height="152" rx="16" fill="#FFFFFF" stroke="#E1E4DE"/>
+  <rect x="644" y="112" width="268" height="6" rx="3" fill="#D58A52"/>
+  <text x="666" y="146" class="mc-t mc-label" fill="#B46934">AFTER · 任务后</text>
+  <text x="666" y="178" class="mc-t mc-bt">反思与归因</text>
+  <text x="666" y="206" class="mc-t mc-bd">· 结果与预期差在哪里？</text>
+  <text x="666" y="228" class="mc-t mc-bd">· 哪些方法有效，哪些没有？</text>
+  <text x="666" y="250" class="mc-t mc-bd">· 下次保留什么、改变什么？</text>
+
+  <rect x="346" y="332" width="268" height="152" rx="16" fill="#FFFFFF" stroke="#E1E4DE"/>
+  <rect x="346" y="332" width="268" height="6" rx="3" fill="#C6A66A"/>
+  <text x="368" y="366" class="mc-t mc-label" fill="#8A6A2E">DURING · 任务中</text>
+  <text x="368" y="398" class="mc-t mc-bt">监控与调节</text>
+  <text x="368" y="426" class="mc-t mc-bd">· 我现在真的理解了吗？</text>
+  <text x="368" y="448" class="mc-t mc-bd">· 卡在哪里？是概念、记忆还是方法？</text>
+  <text x="368" y="470" class="mc-t mc-bd">· 要继续、换方法，还是先停下来？</text>
+
+  <g fill="none" stroke="#29483D" stroke-width="2.3" marker-end="url(#mc-arrow)">
+    <path d="M 200 268 Q 216 382 340 404"/>
+    <path d="M 616 404 Q 744 382 760 270"/>
+  </g>
+
+  <circle cx="480" cy="192" r="62" fill="#29483D"/>
+  <circle cx="480" cy="192" r="53" fill="none" stroke="#C6A66A" stroke-width="1.2" stroke-dasharray="4 5"/>
+  <text x="480" y="187" text-anchor="middle" class="mc-t" font-size="18" font-weight="700" fill="#F7F7F3">元认知</text>
+  <text x="480" y="211" text-anchor="middle" class="mc-t" font-size="11.5" fill="#D6E2DB">知识 · 监控 · 调节</text>
+
+  <g class="mc-t">
+    <rect x="48" y="504" width="270" height="34" rx="17" fill="#E7EEE9"/>
+    <text x="183" y="526" text-anchor="middle" font-size="12.5" fill="#29483D">陷阱 ① 熟悉感 ≠ 真正掌握</text>
+    <rect x="345" y="504" width="270" height="34" rx="17" fill="#F3EAD6"/>
+    <text x="480" y="526" text-anchor="middle" font-size="12.5" fill="#7A5627">陷阱 ② 计划了 ≠ 执行了</text>
+    <rect x="642" y="504" width="270" height="34" rx="17" fill="#FBF0E7"/>
+    <text x="777" y="526" text-anchor="middle" font-size="12.5" fill="#B46934">陷阱 ③ 复盘 ≠ 自责</text>
+  </g>
+  <text x="48" y="558" class="mc-t mc-note">  </text>
+</svg>

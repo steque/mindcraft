@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 860" width="600" height="860" role="img" aria-label="《The Fifth Discipline》原创文字封面">
+  <rect width="600" height="860" fill="#2F5D62"/>
+  <rect x="22" y="22" width="556" height="816" fill="none" stroke="#E0B37A" stroke-width="1" opacity="0.55"/>
+  <text x="50" y="62" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" letter-spacing="2.4" fill="#E0B37A" font-weight="700">MINDCRAFT READING LIST · 06</text>
+  <text x="550" y="62" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" letter-spacing="1.2" fill="#F1EEE4" opacity="0.72">系统思考</text>
+  <g clip-path="url(#clip-fifth-discipline)">
+    
+        <circle cx="300" cy="292" r="150" fill="none" stroke="#E0B37A" stroke-width="2" opacity="0.85"/>
+        <circle cx="300" cy="292" r="116" fill="none" stroke="#E0B37A" stroke-width="2" opacity="0.65"/>
+        <circle cx="300" cy="292" r="82" fill="#E0B37A" opacity="0.9"/>
+        <circle cx="300" cy="292" r="46" fill="#F7F7F3" opacity="0.92"/>
+        <line x1="60" y1="292" x2="540" y2="292" stroke="#F1EEE4" stroke-width="1.2" opacity="0.35"/>
+        <line x1="300" y1="130" x2="300" y2="454" stroke="#F1EEE4" stroke-width="1.2" opacity="0.35"/>
+    <text x="540" y="430" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="168" font-weight="700" fill="#F1EEE4" opacity="0.09">06</text>
+  </g>
+  <defs><clipPath id="clip-fifth-discipline"><rect x="34" y="92" width="532" height="356"/></clipPath></defs>
+  <text x="50" y="506" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="70" font-weight="700" fill="#F1EEE4" letter-spacing="1">第五项修炼</text><line x1="50" y1="590" x2="118" y2="590" stroke="#E0B37A" stroke-width="3"/><text x="50" y="620" font-family="Georgia,'Times New Roman',serif" font-size="24" font-style="italic" fill="#F1EEE4" opacity="0.88">THE FIFTH DISCIPLINE</text>
+  <line x1="50" y1="782" x2="550" y2="782" stroke="#F1EEE4" stroke-width="1" opacity="0.22"/>
+  <text x="50" y="806" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="15" fill="#F1EEE4" opacity="0.86">Peter M. Senge · 1990</text>
+  <text x="550" y="806" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#F1EEE4" opacity="0.5">原创文字封面 · 非出版社原封面</text>
+</svg>

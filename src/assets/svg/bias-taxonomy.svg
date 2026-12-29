@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="bt-title bt-desc" class="mc-diagram">
+  <title id="bt-title">认知偏差分类图</title>
+  <desc id="bt-desc">按信息进入、信息解释、自我保护和他人影响四个环节，将常见认知偏差分为四类，并给出生活例子与提醒。</desc>
+  <defs>
+    <style>
+      .bt-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .bt-h{font-size:28px;font-weight:700;fill:#202923}
+      .bt-sub{font-size:14.5px;fill:#69736D}
+      .bt-ct{font-size:16px;font-weight:700;fill:#F7F7F3}
+      .bt-cs{font-size:11.5px;fill:#F7F7F3;fill-opacity:0.82}
+      .bt-name{font-size:15.5px;font-weight:700;fill:#202923}
+      .bt-desc{font-size:12.5px;fill:#4F5B55}
+      .bt-ex{font-size:12px;fill:#69736D}
+      .bt-note{font-size:12.5px;fill:#69736D}
+    </style>
+  </defs>
+  <rect width="960" height="600" rx="18" fill="#FAF8F3"/>
+  <text x="48" y="56" class="bt-t bt-h">认知偏差分类图</text>
+  <text x="48" y="84" class="bt-t bt-sub">偏差不是“笨”，而是心理捷径在特定情境下产生的可预测偏离</text>
+
+  <rect x="44" y="110" width="207" height="64" rx="12" fill="#29483D"/>
+  <text x="60" y="138" class="bt-t bt-ct">信息如何被注意与记住</text>
+  <text x="60" y="159" class="bt-t bt-cs">信息进入 | 感知与记忆</text>
+
+  <rect x="271" y="110" width="207" height="64" rx="12" fill="#8A5A2B"/>
+  <text x="287" y="138" class="bt-t bt-ct">信息如何被解释</text>
+  <text x="287" y="159" class="bt-t bt-cs">意义建构 | 判断与估计</text>
+
+  <rect x="498" y="110" width="207" height="64" rx="12" fill="#9A5742"/>
+  <text x="514" y="138" class="bt-t bt-ct">自我如何被保护</text>
+  <text x="514" y="159" class="bt-t bt-cs">动机 | 自我形象与损失</text>
+
+  <rect x="725" y="110" width="191" height="64" rx="12" fill="#2F5D62"/>
+  <text x="741" y="138" class="bt-t bt-ct">判断如何被他人影响</text>
+  <text x="741" y="159" class="bt-t bt-cs">社会影响 | 群体与权威</text>
+
+  <g class="bt-t">
+    <rect x="44" y="184" width="207" height="308" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <text x="60" y="218" class="bt-name">确认偏误</text>
+    <text x="60" y="241" class="bt-desc">更愿意寻找、相信和记住</text>
+    <text x="60" y="259" class="bt-desc">支持自己已有观点的信息。</text>
+    <text x="60" y="280" class="bt-ex">例：只看自己认同的评论</text>
+    <line x1="60" y1="300" x2="235" y2="300" stroke="#ECEEE9"/>
+    <text x="60" y="328" class="bt-name">可得性启发</text>
+    <text x="60" y="351" class="bt-desc">越容易想起的例子，越容易</text>
+    <text x="60" y="369" class="bt-desc">被判断为常见或可能发生。</text>
+    <text x="60" y="390" class="bt-ex">例：新闻看多了高估风险</text>
+    <line x1="60" y1="410" x2="235" y2="410" stroke="#ECEEE9"/>
+    <text x="60" y="438" class="bt-name">锚定效应</text>
+    <text x="60" y="461" class="bt-desc">最先接触到的数字会成为</text>
+    <text x="60" y="479" class="bt-desc">后续估计的起点。</text>
+
+    <rect x="271" y="184" width="207" height="308" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <text x="287" y="218" class="bt-name">框架效应</text>
+    <text x="287" y="241" class="bt-desc">同一信息用“收益”或“损失”</text>
+    <text x="287" y="259" class="bt-desc">表述，会改变人的选择。</text>
+    <text x="287" y="280" class="bt-ex">例：90% 存活 vs 10% 死亡</text>
+    <line x1="287" y1="300" x2="462" y2="300" stroke="#ECEEE9"/>
+    <text x="287" y="328" class="bt-name">代表性启发</text>
+    <text x="287" y="351" class="bt-desc">用“像不像某类典型”来判断</text>
+    <text x="287" y="369" class="bt-desc">概率，忽略基准率与样本大小。</text>
+    <text x="287" y="390" class="bt-ex">例：凭一次表现判断能力</text>
+    <line x1="287" y1="410" x2="462" y2="410" stroke="#ECEEE9"/>
+    <text x="287" y="438" class="bt-name">叙事谬误</text>
+    <text x="287" y="461" class="bt-desc">把零散事实串成顺畅故事，</text>
+    <text x="287" y="479" class="bt-desc">并误以为故事就是原因。</text>
+
+    <rect x="498" y="184" width="207" height="308" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <text x="514" y="218" class="bt-name">过度自信</text>
+    <text x="514" y="241" class="bt-desc">高估判断的准确度，或给出</text>
+    <text x="514" y="259" class="bt-desc">过窄的预测区间。</text>
+    <text x="514" y="280" class="bt-ex">例：项目总以为能按时完成</text>
+    <line x1="514" y1="300" x2="689" y2="300" stroke="#ECEEE9"/>
+    <text x="514" y="328" class="bt-name">损失厌恶</text>
+    <text x="514" y="351" class="bt-desc">同等损失比收益更让人难受，</text>
+    <text x="514" y="369" class="bt-desc">于是可能为避免损失而冒险。</text>
+    <text x="514" y="390" class="bt-ex">例：股票套牢却不肯止损</text>
+    <line x1="514" y1="410" x2="689" y2="410" stroke="#ECEEE9"/>
+    <text x="514" y="438" class="bt-name">沉没成本谬误</text>
+    <text x="514" y="461" class="bt-desc">因为已经投入了很多，</text>
+    <text x="514" y="479" class="bt-desc">就继续投入一个糟糕的选择。</text>
+
+    <rect x="725" y="184" width="191" height="308" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <text x="741" y="218" class="bt-name">从众效应</text>
+    <text x="741" y="241" class="bt-desc">为了与多数人一致，</text>
+    <text x="741" y="259" class="bt-desc">改变自己的判断或行为。</text>
+    <text x="741" y="280" class="bt-ex">例：会上大家都点头</text>
+    <line x1="741" y1="300" x2="900" y2="300" stroke="#ECEEE9"/>
+    <text x="741" y="328" class="bt-name">权威效应</text>
+    <text x="741" y="351" class="bt-desc">容易不加检验地接受</text>
+    <text x="741" y="369" class="bt-desc">权威人物或头衔的观点。</text>
+    <text x="741" y="390" class="bt-ex">例：“专家都说……”</text>
+    <line x1="741" y1="410" x2="900" y2="410" stroke="#ECEEE9"/>
+    <text x="741" y="438" class="bt-name">社会认同</text>
+    <text x="741" y="461" class="bt-desc">把“很多人买 / 很多人做”</text>
+    <text x="741" y="479" class="bt-desc">当作正确与否的线索。</text>
+  </g>
+
+  <rect x="44" y="512" width="872" height="62" rx="12" fill="#E7EEE9"/>
+  <text x="64" y="538" class="bt-t" font-size="13.5" font-weight="700" fill="#29483D">使用提醒</text>
+  <text x="64" y="559" class="bt-t" font-size="13" fill="#33463E">分类是方便学习的地图，不是严格的诊断标准；同一情境可能同时涉及多种偏差。认识偏差的目的，是设计更好的判断流程，而不是给自己或他人贴标签。</text>
+</svg>

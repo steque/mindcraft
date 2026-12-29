@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="fc-title fc-desc" class="mc-diagram">
+  <title id="fc-title">学习与记忆曲线示意图</title>
+  <desc id="fc-desc">示意图对比无复习与间隔复习两条记忆保持曲线：无复习时记忆快速下降后趋缓；在关键时间点复习后，记忆被重新抬高，且后续下降更慢。</desc>
+  <defs>
+    <style>
+      .fc-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .fc-h{font-size:28px;font-weight:700;fill:#202923}
+      .fc-sub{font-size:14.5px;fill:#69736D}
+      .fc-axis{font-size:12.5px;fill:#69736D}
+      .fc-tick{font-family:Georgia,serif;font-size:13px;fill:#69736D}
+      .fc-label{font-size:13.5px;font-weight:700}
+      .fc-note{font-size:12.5px;fill:#69736D}
+    </style>
+  </defs>
+  <rect width="960" height="560" rx="18" fill="#FAF8F3"/>
+  <text x="48" y="56" class="fc-t fc-h">学习与记忆曲线：为什么“复习”比“再读一遍”更有效</text>
+  <text x="48" y="84" class="fc-t fc-sub">没有复习时，记忆快速下降后趋于平缓；在即将遗忘时主动提取，会让下一次遗忘来得更慢</text>
+
+  <g class="fc-t">
+    <line x1="90" y1="120" x2="90" y2="432" stroke="#BFC7C0" stroke-width="1.2"/>
+    <line x1="90" y1="432" x2="922" y2="432" stroke="#BFC7C0" stroke-width="1.2"/>
+    <line x1="90" y1="120" x2="922" y2="120" stroke="#ECEEE9"/>
+    <line x1="90" y1="198" x2="922" y2="198" stroke="#ECEEE9"/>
+    <line x1="90" y1="275" x2="922" y2="275" stroke="#ECEEE9"/>
+    <line x1="90" y1="353" x2="922" y2="353" stroke="#ECEEE9"/>
+    <line x1="90" y1="432" x2="922" y2="432" stroke="#BFC7C0" stroke-width="1.2"/>
+
+    <text x="76" y="125" text-anchor="end" class="fc-tick">100%</text>
+    <text x="76" y="203" text-anchor="end" class="fc-tick">75%</text>
+    <text x="76" y="280" text-anchor="end" class="fc-tick">50%</text>
+    <text x="76" y="358" text-anchor="end" class="fc-tick">25%</text>
+    <text x="76" y="437" text-anchor="end" class="fc-tick">0%</text>
+
+    <text x="182" y="456" text-anchor="middle" class="fc-tick">1 天</text>
+    <text x="274" y="456" text-anchor="middle" class="fc-tick">2 天</text>
+    <text x="367" y="456" text-anchor="middle" class="fc-tick">3 天</text>
+    <text x="459" y="456" text-anchor="middle" class="fc-tick">5 天</text>
+    <text x="551" y="456" text-anchor="middle" class="fc-tick">7 天</text>
+    <text x="643" y="456" text-anchor="middle" class="fc-tick">10 天</text>
+    <text x="736" y="456" text-anchor="middle" class="fc-tick">15 天</text>
+    <text x="828" y="456" text-anchor="middle" class="fc-tick">21 天</text>
+    <text x="920" y="456" text-anchor="middle" class="fc-tick">30 天</text>
+    <text x="90" y="456" text-anchor="middle" class="fc-tick">学完</text>
+    <text x="30" y="285" text-anchor="middle" class="fc-t" font-size="12.5" fill="#69736D" transform="rotate(-90 30 285)">记忆保持率（示意）</text>
+    <text x="900" y="456" class="fc-axis" text-anchor="end"> </text>
+    <text x="506" y="484" text-anchor="middle" class="fc-axis">学习后的时间</text>
+  </g>
+
+  <polyline points="90,120 182,300 274,325 367,343 459,359 551,368 643,377 736,384 828,390 920,393" fill="none" stroke="#A8B0AA" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="604" y="352" class="fc-t fc-label" fill="#69736D">无复习：快速下降后趋缓</text>
+
+  <polyline points="90,120 182,275 182,136 274,250 274,142 459,232 459,145 736,219 736,151 920,197" fill="none" stroke="#29483D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#D58A52" stroke="#FAF8F3" stroke-width="2">
+    <circle cx="182" cy="136" r="5.5"/>
+    <circle cx="274" cy="142" r="5.5"/>
+    <circle cx="459" cy="145" r="5.5"/>
+    <circle cx="736" cy="151" r="5.5"/>
+  </g>
+  <text x="300" y="168" class="fc-t fc-label" fill="#29483D">有间隔复习：每次复习后，遗忘曲线变平缓</text>
+
+  <g class="fc-t">
+    <rect x="648" y="94" width="276" height="34" rx="10" fill="#FFFFFF" stroke="#E6E8E2"/>
+    <line x1="664" y1="111" x2="700" y2="111" stroke="#29483D" stroke-width="3"/>
+    <text x="710" y="116" font-size="12.5" fill="#4F5B55">间隔复习</text>
+    <line x1="792" y1="111" x2="828" y2="111" stroke="#A8B0AA" stroke-width="2.6"/>
+    <text x="838" y="116" font-size="12.5" fill="#4F5B55">不复习</text>
+  </g>
+
+  <rect x="46" y="500" width="868" height="42" rx="10" fill="#FFFFFF" stroke="#E6E8E2"/>
+  <text x="62" y="526" class="fc-t fc-note">说明：本图为概念示意，依据艾宾浩斯遗忘曲线与间隔效应的一般形态绘制，不是精确实验数据。实际复习间隔应随材料难度、目标与个人情况调整。</text>
+</svg>

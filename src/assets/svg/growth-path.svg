@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" role="img" aria-labelledby="gp-title gp-desc" class="mc-diagram gp-diagram">
+  <title id="gp-title">认知升级成长路径</title>
+  <desc id="gp-desc">一条包含九个节点的学习路线：认识自己的思维方式、发现认知偏差、学习基础逻辑、建立思维模型、理解底层机制、训练概率判断、学会系统思考、提升决策能力、实践并持续更新认知。每个节点可点击进入相关栏目。</desc>
+  <defs>
+    <style>
+      .gp-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .gp-h{font-size:24px;font-weight:700;fill:#202923}
+      .gp-sub{font-size:13px;fill:#69736D}
+      .gp-path{fill:none;stroke:#C6A66A;stroke-width:3;stroke-dasharray:2 9;stroke-linecap:round}
+      .gp-node{cursor:pointer;outline:none}
+      .gp-node circle.gp-dot{fill:#FFFFFF;stroke:#29483D;stroke-width:2.4;transition:fill .2s,stroke .2s}
+      .gp-node circle.gp-ring{fill:none;stroke:#D58A52;stroke-width:1.6;stroke-dasharray:4 4;opacity:0;transition:opacity .2s}
+      .gp-node:hover circle.gp-ring,.gp-node:focus-visible circle.gp-ring{opacity:1}
+      .gp-node:hover circle.gp-dot,.gp-node:focus-visible circle.gp-dot{fill:#29483D}
+      .gp-node:hover text.gp-num,.gp-node:focus-visible text.gp-num{fill:#F7F7F3}
+      .gp-node text.gp-num{font-family:Georgia,serif;font-size:17px;font-weight:700;fill:#29483D}
+      .gp-node text.gp-name{font-size:14px;font-weight:700;fill:#202923;paint-order:stroke;stroke:#FAF8F3;stroke-width:4px;stroke-linejoin:round}
+      .gp-node text.gp-tag{font-size:11.5px;fill:#69736D;paint-order:stroke;stroke:#FAF8F3;stroke-width:4px;stroke-linejoin:round}
+      .gp-node.is-start circle.gp-dot,.gp-node.is-end circle.gp-dot{fill:#29483D}
+      .gp-node.is-start text.gp-num,.gp-node.is-end text.gp-num{fill:#F7F7F3}
+      .gp-node.is-start:hover circle.gp-dot,.gp-node.is-end:hover circle.gp-dot{fill:#D58A52}
+      .gp-foot{font-size:12.5px;fill:#69736D}
+    </style>
+  </defs>
+  <rect width="1120" height="430" rx="18" fill="#FAF8F3"/>
+  <text x="40" y="42" class="gp-t gp-h">认知升级成长路径</text>
+  <text x="40" y="66" class="gp-t gp-sub">一条可以反复走的路线，而不是只能向上闯关的关卡</text>
+
+  <path class="gp-path" d="M 75 160 C 135 160 135 270 195 270 S 255 160 315 160 S 375 270 435 270 S 495 160 555 160 S 615 270 675 270 S 735 160 795 160 S 855 270 915 270 S 975 160 1035 160"/>
+
+  <g class="gp-node is-start" data-route="categories/cognition/" tabindex="0" role="link" aria-label="第 1 站：认识自己的思维方式，进入认知基础栏目">
+    <circle class="gp-ring" cx="75" cy="160" r="34"/>
+    <circle class="gp-dot" cx="75" cy="160" r="27"/>
+    <text class="gp-num" x="75" y="166" text-anchor="middle">01</text>
+    <text class="gp-name" x="75" y="212" text-anchor="middle">认识自己的</text>
+    <text class="gp-name" x="75" y="231" text-anchor="middle">思维方式</text>
+    <text class="gp-tag" x="75" y="250" text-anchor="middle">元认知与盲区</text>
+  </g>
+
+  <g class="gp-node" data-route="articles/confirmation-bias/" tabindex="0" role="link" aria-label="第 2 站：发现认知偏差，阅读确认偏误">
+    <circle class="gp-ring" cx="195" cy="270" r="34"/>
+    <circle class="gp-dot" cx="195" cy="270" r="27"/>
+    <text class="gp-num" x="195" y="276" text-anchor="middle">02</text>
+    <text class="gp-name" x="195" y="322" text-anchor="middle">发现</text>
+    <text class="gp-name" x="195" y="341" text-anchor="middle">认知偏差</text>
+    <text class="gp-tag" x="195" y="360" text-anchor="middle">心理学与行为</text>
+  </g>
+
+  <g class="gp-node" data-route="articles/logical-fallacies/" tabindex="0" role="link" aria-label="第 3 站：学习基础逻辑，阅读常见逻辑谬误">
+    <circle class="gp-ring" cx="315" cy="160" r="34"/>
+    <circle class="gp-dot" cx="315" cy="160" r="27"/>
+    <text class="gp-num" x="315" y="166" text-anchor="middle">03</text>
+    <text class="gp-name" x="315" y="212" text-anchor="middle">学习</text>
+    <text class="gp-name" x="315" y="231" text-anchor="middle">基础逻辑</text>
+    <text class="gp-tag" x="315" y="250" text-anchor="middle">论证与谬误</text>
+  </g>
+
+  <g class="gp-node" data-route="categories/mental-models/" tabindex="0" role="link" aria-label="第 4 站：建立思维模型，进入思维模型栏目">
+    <circle class="gp-ring" cx="435" cy="270" r="34"/>
+    <circle class="gp-dot" cx="435" cy="270" r="27"/>
+    <text class="gp-num" x="435" y="276" text-anchor="middle">04</text>
+    <text class="gp-name" x="435" y="322" text-anchor="middle">建立</text>
+    <text class="gp-name" x="435" y="341" text-anchor="middle">思维模型</text>
+    <text class="gp-tag" x="435" y="360" text-anchor="middle">多元模型库</text>
+  </g>
+
+  <g class="gp-node" data-route="categories/underlying-logic/" tabindex="0" role="link" aria-label="第 5 站：理解底层机制，进入底层逻辑栏目">
+    <circle class="gp-ring" cx="555" cy="160" r="34"/>
+    <circle class="gp-dot" cx="555" cy="160" r="27"/>
+    <text class="gp-num" x="555" y="166" text-anchor="middle">05</text>
+    <text class="gp-name" x="555" y="212" text-anchor="middle">理解</text>
+    <text class="gp-name" x="555" y="231" text-anchor="middle">底层机制</text>
+    <text class="gp-tag" x="555" y="250" text-anchor="middle">因果与激励</text>
+  </g>
+
+  <g class="gp-node" data-route="articles/probabilistic-thinking/" tabindex="0" role="link" aria-label="第 6 站：训练概率判断，阅读概率思维">
+    <circle class="gp-ring" cx="675" cy="270" r="34"/>
+    <circle class="gp-dot" cx="675" cy="270" r="27"/>
+    <text class="gp-num" x="675" y="276" text-anchor="middle">06</text>
+    <text class="gp-name" x="675" y="322" text-anchor="middle">训练</text>
+    <text class="gp-name" x="675" y="341" text-anchor="middle">概率判断</text>
+    <text class="gp-tag" x="675" y="360" text-anchor="middle">校准与更新</text>
+  </g>
+
+  <g class="gp-node" data-route="categories/systems-thinking/" tabindex="0" role="link" aria-label="第 7 站：学会系统思考，进入系统思考栏目">
+    <circle class="gp-ring" cx="795" cy="160" r="34"/>
+    <circle class="gp-dot" cx="795" cy="160" r="27"/>
+    <text class="gp-num" x="795" y="166" text-anchor="middle">07</text>
+    <text class="gp-name" x="795" y="212" text-anchor="middle">学会</text>
+    <text class="gp-name" x="795" y="231" text-anchor="middle">系统思考</text>
+    <text class="gp-tag" x="795" y="250" text-anchor="middle">反馈与延迟</text>
+  </g>
+
+  <g class="gp-node" data-route="categories/decision/" tabindex="0" role="link" aria-label="第 8 站：提升决策能力，进入决策与判断栏目">
+    <circle class="gp-ring" cx="915" cy="270" r="34"/>
+    <circle class="gp-dot" cx="915" cy="270" r="27"/>
+    <text class="gp-num" x="915" y="276" text-anchor="middle">08</text>
+    <text class="gp-name" x="915" y="322" text-anchor="middle">提升</text>
+    <text class="gp-name" x="915" y="341" text-anchor="middle">决策能力</text>
+    <text class="gp-tag" x="915" y="360" text-anchor="middle">过程与复盘</text>
+  </g>
+
+  <g class="gp-node is-end" data-route="tools/#weekly-practice" tabindex="0" role="link" aria-label="第 9 站：实践并持续更新认知，进入每周认知练习">
+    <circle class="gp-ring" cx="1035" cy="160" r="34"/>
+    <circle class="gp-dot" cx="1035" cy="160" r="27"/>
+    <text class="gp-num" x="1035" y="166" text-anchor="middle">09</text>
+    <text class="gp-name" x="1035" y="212" text-anchor="middle">实践并持续</text>
+    <text class="gp-name" x="1035" y="231" text-anchor="middle">更新认知</text>
+    <text class="gp-tag" x="1035" y="250" text-anchor="middle">每周认知练习</text>
+  </g>
+
+  <text x="40" y="408" class="gp-t gp-foot">点击任一节点，进入对应栏目或练习　·　不必按顺序“通关”：遇到真实问题时，可以从任何一站重新出发，也可以回到前面的节点修正理解。</text>
+</svg>

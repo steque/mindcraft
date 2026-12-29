@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 860" width="600" height="860" role="img" aria-label="《Fooled by Randomness》原创文字封面">
+  <rect width="600" height="860" fill="#2D3A3A"/>
+  <rect x="22" y="22" width="556" height="816" fill="none" stroke="#D58A52" stroke-width="1" opacity="0.55"/>
+  <text x="50" y="62" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" letter-spacing="2.4" fill="#D58A52" font-weight="700">MINDCRAFT READING LIST · 09</text>
+  <text x="550" y="62" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" letter-spacing="1.2" fill="#EFE9DD" opacity="0.72">风险与不确定性</text>
+  <g clip-path="url(#clip-fooled-by-randomness)">
+    
+        <rect x="170" y="140" width="260" height="300" fill="none" stroke="#EFE9DD" stroke-width="1.4" opacity="0.45" transform="rotate(18 300 290)"/>
+        <rect x="170" y="140" width="260" height="300" fill="#D58A52" opacity="0.82" transform="rotate(38 300 290)"/>
+        <rect x="170" y="140" width="260" height="300" fill="none" stroke="#F7F7F3" stroke-width="1.6" opacity="0.8" transform="rotate(58 300 290)"/>
+        <circle cx="300" cy="290" r="22" fill="#F7F7F3"/>
+    <text x="540" y="430" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="168" font-weight="700" fill="#EFE9DD" opacity="0.09">09</text>
+  </g>
+  <defs><clipPath id="clip-fooled-by-randomness"><rect x="34" y="92" width="532" height="356"/></clipPath></defs>
+  <text x="50" y="506" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="54" font-weight="700" fill="#EFE9DD" letter-spacing="1">随机漫步</text><text x="50" y="568" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="54" font-weight="700" fill="#EFE9DD" letter-spacing="1">的傻瓜</text><line x1="50" y1="636" x2="118" y2="636" stroke="#D58A52" stroke-width="3"/><text x="50" y="666" font-family="Georgia,'Times New Roman',serif" font-size="24" font-style="italic" fill="#EFE9DD" opacity="0.88">FOOLED BY RANDOMNESS</text>
+  <line x1="50" y1="782" x2="550" y2="782" stroke="#EFE9DD" stroke-width="1" opacity="0.22"/>
+  <text x="50" y="806" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="15" fill="#EFE9DD" opacity="0.86">Nassim Nicholas Taleb · 2001</text>
+  <text x="550" y="806" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#EFE9DD" opacity="0.5">原创文字封面 · 非出版社原封面</text>
+</svg>

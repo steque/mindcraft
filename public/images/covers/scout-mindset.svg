@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 860" width="600" height="860" role="img" aria-label="《The Scout Mindset》原创文字封面">
+  <rect width="600" height="860" fill="#F1E7D6"/>
+  <rect x="22" y="22" width="556" height="816" fill="none" stroke="#C6A66A" stroke-width="1" opacity="0.55"/>
+  <text x="50" y="62" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" letter-spacing="2.4" fill="#C6A66A" font-weight="700">MINDCRAFT READING LIST · 03</text>
+  <text x="550" y="62" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" letter-spacing="1.2" fill="#29483D" opacity="0.72">批判性思维</text>
+  <g clip-path="url(#clip-scout-mindset)">
+    
+        <rect x="170" y="140" width="260" height="300" fill="none" stroke="#29483D" stroke-width="1.4" opacity="0.45" transform="rotate(18 300 290)"/>
+        <rect x="170" y="140" width="260" height="300" fill="#C6A66A" opacity="0.82" transform="rotate(38 300 290)"/>
+        <rect x="170" y="140" width="260" height="300" fill="none" stroke="#F1E7D6" stroke-width="1.6" opacity="0.8" transform="rotate(58 300 290)"/>
+        <circle cx="300" cy="290" r="22" fill="#F1E7D6"/>
+    <text x="540" y="430" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="168" font-weight="700" fill="#29483D" opacity="0.09">03</text>
+  </g>
+  <defs><clipPath id="clip-scout-mindset"><rect x="34" y="92" width="532" height="356"/></clipPath></defs>
+  <text x="50" y="506" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="44" font-weight="700" fill="#29483D" letter-spacing="1">探索者心态</text><text x="50" y="558" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="44" font-weight="700" fill="#29483D" letter-spacing="1">（又译侦察</text><text x="50" y="610" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="44" font-weight="700" fill="#29483D" letter-spacing="1">兵心态）</text><line x1="50" y1="668" x2="118" y2="668" stroke="#C6A66A" stroke-width="3"/><text x="50" y="698" font-family="Georgia,'Times New Roman',serif" font-size="24" font-style="italic" fill="#29483D" opacity="0.88">THE SCOUT MINDSET</text>
+  <line x1="50" y1="782" x2="550" y2="782" stroke="#29483D" stroke-width="1" opacity="0.22"/>
+  <text x="50" y="806" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="15" fill="#29483D" opacity="0.86">Julia Galef · 2021</text>
+  <text x="550" y="806" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#29483D" opacity="0.5">原创文字封面 · 非出版社原封面</text>
+</svg>

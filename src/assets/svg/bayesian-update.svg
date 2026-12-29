@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" role="img" aria-labelledby="bu-title bu-desc" class="mc-diagram">
+  <title id="bu-title">贝叶斯更新示意图</title>
+  <desc id="bu-desc">以项目成功判断为例：先验概率 30%，新证据在成功时出现概率 70%、失败时出现概率 20%，更新后验概率为 60%。</desc>
+  <defs>
+    <marker id="bu-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#29483D"/></marker>
+    <style>
+      .bu-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .bu-h{font-size:28px;font-weight:700;fill:#202923}
+      .bu-sub{font-size:14.5px;fill:#69736D}
+      .bu-pt{font-size:16px;font-weight:700;fill:#202923}
+      .bu-label{font-size:12px;fill:#69736D}
+      .bu-num{font-family:Georgia,serif;font-size:30px;font-weight:700;fill:#29483D}
+      .bu-bd{font-size:12.5px;fill:#4F5B55}
+      .bu-note{font-size:12.5px;fill:#69736D}
+      .bu-formula{font-family:Georgia,"Times New Roman",serif;font-size:17px;fill="#F7F7F3"}
+    </style>
+  </defs>
+  <rect width="960" height="580" rx="18" fill="#FAF8F3"/>
+  <text x="48" y="56" class="bu-t bu-h">贝叶斯更新：让证据按强度移动你的判断</text>
+  <text x="48" y="84" class="bu-t bu-sub">示例：判断一个新项目能否成功——“核心客户愿意付定金”这条证据，应该让把握变化多少？</text>
+
+  <g class="bu-t">
+    <rect x="40" y="108" width="268" height="262" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <text x="60" y="140" class="bu-label" font-weight="700" letter-spacing="1.2">第 1 步 · 先验</text>
+    <text x="60" y="168" class="bu-pt">在证据出现前，成功概率是 30%</text>
+    <text x="60" y="192" class="bu-label">100 个格子中，30 个涂色代表“成功”</text>
+    <g>
+      <rect x="64" y="208" width="18" height="18" rx="3" fill="#29483D"/><rect x="84" y="208" width="18" height="18" rx="3" fill="#29483D"/><rect x="104" y="208" width="18" height="18" rx="3" fill="#29483D"/><rect x="124" y="208" width="18" height="18" rx="3" fill="#29483D"/><rect x="144" y="208" width="18" height="18" rx="3" fill="#29483D"/><rect x="164" y="208" width="18" height="18" rx="3" fill="#29483D"/><rect x="184" y="208" width="18" height="18" rx="3" fill="#29483D"/><rect x="204" y="208" width="18" height="18" rx="3" fill="#29483D"/><rect x="224" y="208" width="18" height="18" rx="3" fill="#29483D"/><rect x="244" y="208" width="18" height="18" rx="3" fill="#29483D"/>
+      <rect x="64" y="229" width="18" height="18" rx="3" fill="#29483D"/><rect x="84" y="229" width="18" height="18" rx="3" fill="#29483D"/><rect x="104" y="229" width="18" height="18" rx="3" fill="#29483D"/><rect x="124" y="229" width="18" height="18" rx="3" fill="#29483D"/><rect x="144" y="229" width="18" height="18" rx="3" fill="#29483D"/><rect x="164" y="229" width="18" height="18" rx="3" fill="#29483D"/><rect x="184" y="229" width="18" height="18" rx="3" fill="#29483D"/><rect x="204" y="229" width="18" height="18" rx="3" fill="#29483D"/><rect x="224" y="229" width="18" height="18" rx="3" fill="#29483D"/><rect x="244" y="229" width="18" height="18" rx="3" fill="#29483D"/>
+      <rect x="64" y="250" width="18" height="18" rx="3" fill="#29483D"/><rect x="84" y="250" width="18" height="18" rx="3" fill="#29483D"/><rect x="104" y="250" width="18" height="18" rx="3" fill="#29483D"/><rect x="124" y="250" width="18" height="18" rx="3" fill="#29483D"/><rect x="144" y="250" width="18" height="18" rx="3" fill="#29483D"/><rect x="164" y="250" width="18" height="18" rx="3" fill="#29483D"/><rect x="184" y="250" width="18" height="18" rx="3" fill="#29483D"/><rect x="204" y="250" width="18" height="18" rx="3" fill="#29483D"/><rect x="224" y="250" width="18" height="18" rx="3" fill="#29483D"/><rect x="244" y="250" width="18" height="18" rx="3" fill="#29483D"/>
+      <rect x="64" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="84" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="104" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="124" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="144" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="164" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="184" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="204" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="224" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="244" y="271" width="18" height="18" rx="3" fill="#EAEDE8"/>
+      <rect x="64" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="84" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="104" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="124" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="144" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="164" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="184" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="204" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="224" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="244" y="292" width="18" height="18" rx="3" fill="#EAEDE8"/>
+      <rect x="64" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="84" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="104" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="124" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="144" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="164" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="184" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="204" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="224" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="244" y="313" width="18" height="18" rx="3" fill="#EAEDE8"/>
+      <rect x="64" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="84" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="104" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="124" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="144" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="164" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="184" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="204" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="224" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/><rect x="244" y="334" width="18" height="18" rx="3" fill="#EAEDE8"/>
+    </g>
+    <text x="60" y="362" class="bu-bd">先验不一定“对”，它只是当前最好的起点。</text>
+
+    <rect x="342" y="108" width="268" height="262" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <text x="362" y="140" class="bu-label" font-weight="700" letter-spacing="1.2">第 2 步 · 证据的“似然”</text>
+    <text x="362" y="168" class="bu-pt">这条证据在两种世界里有多常见？</text>
+    <text x="362" y="206" class="bu-bd">如果项目最终会成功：</text>
+    <rect x="362" y="216" width="224" height="16" rx="8" fill="#F1E7DB"/>
+    <rect x="362" y="216" width="157" height="16" rx="8" fill="#D58A52"/>
+    <text x="594" y="230" class="bu-t" font-size="13" font-weight="700" fill="#B46934">70%</text>
+    <text x="362" y="264" class="bu-bd">如果项目最终会失败：</text>
+    <rect x="362" y="274" width="224" height="16" rx="8" fill="#EAEDE8"/>
+    <rect x="362" y="274" width="45" height="16" rx="8" fill="#8B9690"/>
+    <text x="594" y="288" class="bu-t" font-size="13" font-weight="700" fill="#5E6863">20%</text>
+    <text x="362" y="322" class="bu-bd">这条证据在“会成功”的世界里出现得</text>
+    <text x="362" y="341" class="bu-bd">更常见，因此它会推高成功的概率——</text>
+    <text x="362" y="360" class="bu-bd">但不会把概率直接推到 100%。</text>
+
+    <rect x="644" y="108" width="276" height="262" rx="14" fill="#FFFFFF" stroke="#E1E4DE"/>
+    <text x="664" y="140" class="bu-label" font-weight="700" letter-spacing="1.2">第 3 步 · 后验</text>
+    <text x="664" y="168" class="bu-pt">看到证据后，成功概率更新为 60%</text>
+    <line x1="664" y1="190" x2="900" y2="190" stroke="#ECEEE9"/>
+    <text x="664" y="226" class="bu-bd">原有把握 30%</text>
+    <rect x="664" y="236" width="48" height="16" rx="8" fill="#29483D"/>
+    <text x="664" y="278" class="bu-bd">证据带来的增量 +30%</text>
+    <rect x="712" y="266" width="48" height="16" rx="8" fill="#D58A52"/>
+    <text x="664" y="310" class="bu-bd">更新后 60%</text>
+    <rect x="664" y="320" width="96" height="20" rx="10" fill="#29483D"/>
+    <rect x="712" y="320" width="48" height="20" rx="10" fill="#D58A52"/>
+    <text x="776" y="335" class="bu-t" font-size="18" font-weight="700" fill="#29483D">60%</text>
+    <text x="664" y="359" class="bu-bd">小幅、可累积的更新，比“全信或全不信”更接近学习。</text>
+  </g>
+
+  <g fill="none" stroke="#29483D" stroke-width="2" marker-end="url(#bu-arrow)">
+    <path d="M 310 238 L 334 238"/><path d="M 612 238 L 636 238"/>
+  </g>
+
+  <rect x="92" y="394" width="776" height="52" rx="12" fill="#29483D"/>
+  <text x="480" y="427" text-anchor="middle" class="bu-formula">P(成功 | 证据) = P(证据 | 成功) × P(成功) ÷ P(证据) = 0.7 × 0.3 ÷ (0.7×0.3 + 0.2×0.7) = 0.21 ÷ 0.35 = 60%</text>
+
+  <text x="48" y="486" class="bu-t" font-size="13.5" font-weight="700" fill="#29483D">更新前问三个问题</text>
+  <text x="48" y="510" class="bu-t" font-size="13" fill="#4F5B55">① 我的先验有基准率或数据支撑吗？　② 这条证据在“假设为真”和“假设为假”时分别有多常见？　③ 它是独立的新信息，还是重复了我已经知道的？</text>
+  <text x="48" y="548" class="bu-t bu-note">图中数值仅为教学示意，不是对真实项目的预测。贝叶斯思维不是“永远不确定”，而是让信念随证据强度有方向、有幅度地移动。</text>
+</svg>

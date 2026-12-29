@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title data-mc-head>MindCraft · 认知升级｜思维模型与底层逻辑</title>
+    <meta data-mc-head name="description" content="MindCraft 是一个面向普通人的认知升级知识平台：用严谨而好读的中文文章，讲清认知科学、思维模型、底层逻辑、批判性思维、决策科学与个人成长，并提供可以实际使用的思考工具。" />
+    <link data-mc-head rel="canonical" href="https://steque.github.io/mindcraft/" />
+    <meta data-mc-head property="og:site_name" content="MindCraft · 认知升级" />
+    <meta data-mc-head property="og:locale" content="zh_CN" />
+    <meta data-mc-head property="og:type" content="website" />
+    <meta data-mc-head property="og:title" content="MindCraft · 认知升级｜思维模型与底层逻辑" />
+    <meta data-mc-head property="og:description" content="Think Clearly. Understand Deeply. Decide Better. 看清问题本质，建立自己的思考系统。" />
+    <meta data-mc-head property="og:url" content="https://steque.github.io/mindcraft/" />
+    <meta data-mc-head property="og:image" content="https://steque.github.io/mindcraft/images/og-cover.jpg" />
+    <meta data-mc-head name="twitter:card" content="summary_large_image" />
+    <meta data-mc-head name="theme-color" content="#F7F7F3" />
+    <meta name="theme-color" content="#F7F7F3" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('mindcraft:theme');
+          if (t !== 'dark' && t !== 'light') {
+            t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          document.documentElement.setAttribute('data-theme', t);
+          document.documentElement.style.colorScheme = t;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#app">跳到主要内容</a>
+    <header class="site-header" id="site-header"></header>
+    <main id="app" tabindex="-1">
+      <div class="boot-loading" role="status">
+        <span class="boot-mark" aria-hidden="true"></span>
+        <p>正在打开 MindCraft…</p>
+      </div>
+    </main>
+    <footer class="site-footer" id="site-footer"></footer>
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
+    </button>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+    <noscript>
+      <div class="noscript-note">
+        <p>MindCraft 的完整阅读、全站搜索与认知工具需要启用 JavaScript。</p>
+        <p>你仍然可以访问：<a href="/mindcraft/articles/">全部文章</a> · <a href="/mindcraft/books/">书籍与资源</a> · <a href="/mindcraft/about/">关于本站</a></p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

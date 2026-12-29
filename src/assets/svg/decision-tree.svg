@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="dt-title dt-desc" class="mc-diagram">
+  <title id="dt-title">决策树示意图</title>
+  <desc id="dt-desc">从选择方案 A 或 B 出发，分别列出成功与失败的概率和结果，并计算期望值：方案 A 为 3.9 万，方案 B 为 2.4 万。</desc>
+  <defs>
+    <marker id="dt-arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#69736D"/></marker>
+    <style>
+      .dt-t{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+      .dt-h{font-size:28px;font-weight:700;fill:#202923}
+      .dt-sub{font-size:14.5px;fill:#69736D}
+      .dt-node{font-size:15px;font-weight:700;fill:#202923}
+      .dt-bd{font-size:12.5px;fill:#4F5B55}
+      .dt-prob{font-family:Georgia,serif;font-size:13px;font-weight:700;fill:#8A5A2B}
+      .dt-ev{font-family:Georgia,serif;font-size:17px;font-weight:700;fill:#29483D}
+      .dt-note{font-size:12.5px;fill:#69736D}
+    </style>
+  </defs>
+  <rect width="960" height="560" rx="18" fill="#FAF8F3"/>
+  <text x="48" y="56" class="dt-t dt-h">决策树：把选择、概率与结果摊开</text>
+  <text x="48" y="84" class="dt-t dt-sub">示例：两个方案，成功与失败的概率和损益不同，哪一个更值得选？</text>
+
+  <g class="dt-t" font-size="12" fill="#69736D">
+    <rect x="48" y="102" width="14" height="14" rx="2" fill="#29483D"/><text x="68" y="114">决策点（你选择）</text>
+    <circle cx="168" cy="109" r="7" fill="#D58A52"/><text x="181" y="114">机会点（不确定性）</text>
+    <rect x="306" y="102" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#B9C0BA"/><text x="326" y="114">结果（收益 / 损失）</text>
+  </g>
+
+  <rect x="40" y="242" width="150" height="88" rx="10" fill="#29483D"/>
+  <text x="115" y="271" text-anchor="middle" fill="#C6A66A" font-size="11.5" letter-spacing="1.5">决策点</text>
+  <text x="115" y="294" text-anchor="middle" fill="#F7F7F3" font-size="16.5" font-weight="700">选方案 A 还是 B？</text>
+  <text x="115" y="314" text-anchor="middle" fill="#D6E2DB" font-size="12">同一笔预算，只能选一个</text>
+
+  <g fill="none" stroke="#69736D" stroke-width="1.8" marker-end="url(#dt-arrow)">
+    <path d="M 190 272 C 230 272 220 170 252 170"/>
+    <path d="M 190 300 C 230 300 220 376 252 376"/>
+    <path d="M 296 152 L 408 124"/>
+    <path d="M 296 188 L 408 206"/>
+    <path d="M 296 358 L 408 326"/>
+    <path d="M 296 394 L 408 410"/>
+  </g>
+
+  <circle cx="275" cy="168" r="22" fill="#FBF0E7" stroke="#D58A52" stroke-width="2"/>
+  <text x="316" y="150" text-anchor="middle" class="dt-t" font-size="12.5" font-weight="700" fill="#202923">方案 A · 稳健</text>
+  <text x="290" y="250" class="dt-t" font-size="12" fill="#69736D">投入 2 万</text>
+
+  <circle cx="275" cy="376" r="22" fill="#FBF0E7" stroke="#D58A52" stroke-width="2"/>
+  <text x="316" y="345" text-anchor="middle" class="dt-t" font-size="12.5" font-weight="700" fill="#202923">方案 B · 进取</text>
+
+  <g>
+    <rect x="414" y="102" width="242" height="50" rx="10" fill="#FFFFFF" stroke="#DCE1DB"/>
+    <text x="430" y="124" class="dt-prob">70% 成功</text><text x="430" y="142" class="dt-t dt-bd">净收益 +6 万元</text>
+
+    <rect x="414" y="186" width="242" height="50" rx="10" fill="#FFFFFF" stroke="#DCE1DB"/>
+    <text x="430" y="208" class="dt-prob">30% 失败</text><text x="430" y="226" class="dt-t dt-bd">净损失 −1 万元</text>
+
+    <rect x="414" y="300" width="242" height="50" rx="10" fill="#FFFFFF" stroke="#DCE1DB"/>
+    <text x="430" y="322" class="dt-prob">40% 成功</text><text x="430" y="340" class="dt-t dt-bd">净收益 +15 万元</text>
+
+    <rect x="414" y="384" width="242" height="50" rx="10" fill="#FFFFFF" stroke="#DCE1DB"/>
+    <text x="430" y="406" class="dt-prob">60% 失败</text><text x="430" y="424" class="dt-t dt-bd">净损失 −6 万元</text>
+  </g>
+
+  <g fill="none" stroke="#29483D" stroke-width="1.8" stroke-dasharray="4 4">
+    <path d="M 656 127 C 692 127 680 170 704 170"/>
+    <path d="M 656 211 C 692 211 680 170 704 170"/>
+    <path d="M 656 325 C 692 325 680 376 704 376"/>
+    <path d="M 656 409 C 692 409 680 376 704 376"/>
+  </g>
+
+  <rect x="708" y="134" width="204" height="72" rx="12" fill="#E7EEE9" stroke="#29483D"/>
+  <text x="724" y="158" class="dt-t" font-size="11.5" font-weight="700" fill="#29483D" letter-spacing="1">方案 A · 期望值</text>
+  <text x="724" y="180" class="dt-ev">0.7×6 + 0.3×(−1)</text>
+  <text x="724" y="199" class="dt-ev">= 3.9 万元</text>
+
+  <rect x="708" y="340" width="204" height="72" rx="12" fill="#E7EEE9" stroke="#29483D"/>
+  <text x="724" y="364" class="dt-t" font-size="11.5" font-weight="700" fill="#29483D" letter-spacing="1">方案 B · 期望值</text>
+  <text x="724" y="386" class="dt-ev">0.4×15 + 0.6×(−6)</text>
+  <text x="724" y="405" class="dt-ev">= 2.4 万元</text>
+
+  <text x="728" y="464" class="dt-t" font-size="12.5" fill="#69736D">期望值较高 ≠ 一定该选 A</text>
+
+  <rect x="40" y="486" width="872" height="48" rx="10" fill="#FFFFFF" stroke="#E6E8E2"/>
+  <text x="56" y="506" class="dt-t" font-size="12.5" fill="#4F5B55">读图顺序：从左到右画出选择与可能结果 → 为每条分支估计概率与损益 → 从右向左计算期望值 → 再检查一次下行风险与可逆性。</text>
+  <text x="56" y="525" class="dt-t dt-note">决策时要问：我能承受方案 B 失败时损失 6 万吗？这个决定可逆吗？数字只是示意，实际概率与损益需要数据与判断。</text>
+</svg>

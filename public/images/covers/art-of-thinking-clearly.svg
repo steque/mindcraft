@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 860" width="600" height="860" role="img" aria-label="《The Art of Thinking Clearly》原创文字封面">
+  <rect width="600" height="860" fill="#F3E6D8"/>
+  <rect x="22" y="22" width="556" height="816" fill="none" stroke="#29483D" stroke-width="1" opacity="0.55"/>
+  <text x="50" y="62" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13" letter-spacing="2.4" fill="#29483D" font-weight="700">MINDCRAFT READING LIST · 10</text>
+  <text x="550" y="62" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="12" letter-spacing="1.2" fill="#5B3A29" opacity="0.72">认知偏差</text>
+  <g clip-path="url(#clip-art-of-thinking-clearly)">
+    
+        <circle cx="300" cy="290" r="138" fill="none" stroke="#29483D" stroke-width="2.4"/>
+        <ellipse cx="300" cy="290" rx="196" ry="72" fill="none" stroke="#5B3A29" stroke-width="1.4" opacity="0.5" transform="rotate(-28 300 290)"/>
+        <circle cx="300" cy="160" r="30" fill="#29483D"/>
+        <circle cx="458" cy="206" r="12" fill="#5B3A29" opacity="0.8"/>
+        <circle cx="122" cy="386" r="18" fill="#29483D" opacity="0.85"/>
+        <line x1="300" y1="160" x2="300" y2="428" stroke="#5B3A29" stroke-width="1.2" opacity="0.3" stroke-dasharray="4 6"/>
+    <text x="540" y="430" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="168" font-weight="700" fill="#5B3A29" opacity="0.09">10</text>
+  </g>
+  <defs><clipPath id="clip-art-of-thinking-clearly"><rect x="34" y="92" width="532" height="356"/></clipPath></defs>
+  <text x="50" y="506" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="54" font-weight="700" fill="#5B3A29" letter-spacing="1">清醒思考</text><text x="50" y="568" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="54" font-weight="700" fill="#5B3A29" letter-spacing="1">的艺术</text><line x1="50" y1="636" x2="118" y2="636" stroke="#29483D" stroke-width="3"/><text x="50" y="666" font-family="Georgia,'Times New Roman',serif" font-size="24" font-style="italic" fill="#5B3A29" opacity="0.88">THE ART OF THINKING CLEARLY</text>
+  <line x1="50" y1="782" x2="550" y2="782" stroke="#5B3A29" stroke-width="1" opacity="0.22"/>
+  <text x="50" y="806" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="15" fill="#5B3A29" opacity="0.86">Rolf Dobelli · 2011</text>
+  <text x="550" y="806" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="10.5" fill="#5B3A29" opacity="0.5">原创文字封面 · 非出版社原封面</text>
+</svg>
